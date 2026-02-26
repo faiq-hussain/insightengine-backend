@@ -1,4 +1,5 @@
 {
+  "start": "node server.js",
   "name": "ai-insight-engine-backend",
   "version": "1.0.0",
   "description": "AI Conversational Insight Engine - Backend API (Powered by Google Gemini - FREE)",
